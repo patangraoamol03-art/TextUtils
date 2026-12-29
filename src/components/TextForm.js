@@ -9,11 +9,16 @@ export default function TextForm(props) {
       setText(newText);
     }
 
+    const handleLoClick  = () =>{
+      let newText = text.toLowerCase();
+      setText(newText);
+    }
     const handleOnChange = (event) =>{
       console.log("On Change");
       setText(event.target.value);
     }
 
+    let words = text.split(" ").filter((word) => word !== "").length;
 
     return (
     <div>
@@ -22,9 +27,20 @@ export default function TextForm(props) {
          <textarea className="form-control" value = {text} onChange = {handleOnChange} id="myBox" rows="8"></textarea>
          </div>
          <div>
-         <button className="btn btn-primary" onClick={handleOnClick}>
+         <button className="btn btn-primary mx-1" onClick={handleOnClick}>
             ConvertToUppercase
          </button>
+         <button className="btn btn-primary mx-1" onClick={handleLoClick}>
+            ConvertToLowercase
+         </button>
+         
+        </div>
+        <div className="container my-3">
+          <h1>YOUR TEXT SUMMARY</h1>
+          <p> {words} words and {text.length} characters</p>
+          <p>It will take about {0.008 * text.split(" ").length} minutes to read </p>
+          <h2>PREVIEW</h2>
+          <p>{text}</p>
         </div>
     </div>
   
