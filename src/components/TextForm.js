@@ -8,15 +8,30 @@ export default function TextForm(props) {
       let newText = text.toUpperCase();
       setText(newText);
     }
-
     const handleLoClick  = () =>{
       let newText = text.toLowerCase();
+      setText(newText);
+    }
+    const handleClearClick = () =>{
+      setText("");  
+    }
+    const handleZigZagClick = () =>{
+      let newText = "";
+
+      for(let i = 0 ; i < text.length ; i++){
+        if(i%2===0){
+          newText += text[i].toUpperCase();
+        }
+        else{
+          newText += text[i].toLowerCase();
+        }
+      }
       setText(newText);
     }
     const handleOnChange = (event) =>{
       console.log("On Change");
       setText(event.target.value);
-    }
+    }    
 
     let words = text.split(" ").filter((word) => word !== "").length;
 
@@ -32,6 +47,12 @@ export default function TextForm(props) {
          </button>
          <button className="btn btn-primary mx-1" onClick={handleLoClick}>
             ConvertToLowercase
+         </button>
+         <button className='btn btn-primary mx-1' onClick={handleZigZagClick}>
+            ZigZagCharacters
+         </button>
+          <button className="btn btn-primary mx-1" onClick={handleClearClick}>
+            ClearText
          </button>
          
         </div>
