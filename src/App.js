@@ -8,7 +8,7 @@ function App() {
   const toggleMode = () =>{
     if(mode === 'light'){
       setMode('dark');
-      document.body.style.backgroundColor = 'grey';
+      document.body.style.backgroundColor = '#042743';
     }
     else{
       setMode('light');
@@ -20,7 +20,7 @@ function App() {
     <>
        <Navbar title = "TextUtils" about = "about" mode ={mode} toggleMode = {toggleMode}/>
     <div className="container my-3">
-       <TextForm heading = "Enter the text you want to analyze" />
+       <TextForm heading = "Enter the text you want to analyze" mode={mode} />
     </div>
    
     </>
