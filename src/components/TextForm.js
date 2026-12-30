@@ -1,7 +1,7 @@
 import React , {useState} from 'react'
 
 export default function TextForm(props) {
-    const [text,setText] = useState("Enter text here");
+    const [text,setText] = useState(" ");
     
     const handleOnClick = () =>{
       console.log("UpperCasse wass clicked" + text);
@@ -14,6 +14,10 @@ export default function TextForm(props) {
     }
     const handleClearClick = () =>{
       setText("");  
+    }
+    const handleRevClick = () =>{
+      let newText = text.split("").reverse().join("");
+      setText(newText);
     }
     const handleZigZagClick = () =>{
       let newText = "";
@@ -36,10 +40,11 @@ export default function TextForm(props) {
     let words = text.split(" ").filter((word) => word !== "").length;
 
     return (
-    <div>
+    <div className= "container" style = {{color: props.mode ==='light'?'dark':'light'}}>
          <h1>{props.heading}</h1>
          <div className="mb-3">
-         <textarea className="form-control" value = {text} onChange = {handleOnChange} id="myBox" rows="8"></textarea>
+         <textarea className="form-control" value = {text} onChange = {handleOnChange} 
+         style = {{color: props.mode ==='dark'?'grey':'light'}} id="myBox" rows="8"></textarea>
          </div>
          <div>
          <button className="btn btn-primary mx-1" onClick={handleOnClick}>
@@ -47,6 +52,9 @@ export default function TextForm(props) {
          </button>
          <button className="btn btn-primary mx-1" onClick={handleLoClick}>
             ConvertToLowercase
+         </button>
+         <button className="btn btn-primary mx-1" onClick={handleRevClick}>
+            ReverseText
          </button>
          <button className='btn btn-primary mx-1' onClick={handleZigZagClick}>
             ZigZagCharacters
@@ -61,7 +69,7 @@ export default function TextForm(props) {
           <p> {words} words and {text.length} characters</p>
           <p>It will take about {0.008 * text.split(" ").length} minutes to read </p>
           <h2>PREVIEW</h2>
-          <p>{text}</p>
+          <p>{text.length>0 ?text:"Enter something in the box"}</p>
         </div>
     </div>
   
