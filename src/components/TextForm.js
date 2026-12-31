@@ -7,17 +7,21 @@ export default function TextForm(props) {
       console.log("UpperCasse wass clicked" + text);
       let newText = text.toUpperCase();
       setText(newText);
+      props.showAlert("Converted to uppercase","success");
     }
     const handleLoClick  = () =>{
       let newText = text.toLowerCase();
       setText(newText);
+      props.showAlert("Converted to lowercase","success");
     }
     const handleClearClick = () =>{
       setText("");  
+      props.showAlert("Text cleared","success");
     }
     const handleRevClick = () =>{
       let newText = text.split("").reverse().join("");
       setText(newText);
+      props.showAlert("Text reversed","success");
     }
     const handleZigZagClick = () =>{
       let newText = "";
@@ -31,6 +35,7 @@ export default function TextForm(props) {
         }
       }
       setText(newText);
+      props.showAlert("Zigzagged Text","success");
     }
     const handleOnChange = (event) =>{
       console.log("On Change");
