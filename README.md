@@ -1,70 +1,118 @@
-# Getting Started with Create React App
+# TextUtils - Text Manipulation Tool
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+TextUtils is a React-based web application that provides useful text manipulation features. It allows users to perform common text operations easily through a simple and interactive user interface.
 
-## Available Scripts
+## Screenshots
 
-In the project directory, you can run:
+### Home Page
 
-### `npm start`
+![TextUtils Home Page](screenshots/home.png)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### About Page
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+![TextUtils About Page](screenshots/about.png)
 
-### `npm test`
+### Dark Mode
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+![TextUtils Dark Mode](screenshots/darkmode.png)
 
-### `npm run build`
+## Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Convert text to UPPERCASE.
+- Convert text to lowercase.
+- Clear text with a single click.
+- Count words and characters.
+- Calculate estimated reading time.
+- Switch between Light Mode and Dark Mode.
+- Navigate between Home and About pages.
+- Display alerts for user actions.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Tech Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **Frontend:** React.js
+- **Styling:** CSS, Bootstrap
+- **Routing:** React Router
+- **State Management:** React Hooks (useState)
+- **Development Tool:** Visual Studio Code
 
-### `npm run eject`
+## Installation and Setup
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+**1. Clone the repository**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+**2. Navigate to the project directory**
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+cd TextUtils
+```
 
-## Learn More
+**3. Install dependencies**
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm install
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+**4. Start the development server**
 
-### Code Splitting
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+If you are using Vite:
 
-### Analyzing the Bundle Size
+```bash
+npm run dev
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+**5. Open in browser**
 
-### Making a Progressive Web App
+Visit the local URL displayed in your terminal.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Project Structure
 
-### Advanced Configuration
+```text
+TextUtils/
+│
+├── screenshots/
+│   ├── home.png
+│   ├── about.png
+│   └── darkmode.png
+│
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.js
+│   │   ├── TextForm.js
+│   │   ├── About.js
+│   │   └── Alert.js
+│   │
+│   ├── App.js
+│   ├── App.css
+│   └── index.js
+│
+├── package.json
+└── README.md
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## What I Learned
 
-### Deployment
+- Building reusable components in React.
+- Managing component state using the `useState` hook.
+- Handling user events and text operations.
+- Passing data and functions through props.
+- Implementing navigation using React Router.
+- Applying conditional rendering.
+- Creating an interactive user interface.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Author
 
-### `npm run build` fails to minify
+**Amol**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+GitHub: [patangraoamol03-art](https://github.com/patangraoamol03-art)
+
+---
+
+*Built as a hands-on React.js learning project.*
